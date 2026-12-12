@@ -142,13 +142,13 @@ provider "azurerm" {
 #        value = "true"
 #      }
 
-      # Filesystem extension source
+# Filesystem extension source
 #      env {
 #        name  = "Marketplace__ExtensionSourceDirectory"
 #        value = "/data/extensions"
 #      }
 
-      # Logs directory
+# Logs directory
 #      env {
 #        name  = "Marketplace__LogsDirectory"
 #        value = "/data/logs"
@@ -159,27 +159,27 @@ provider "azurerm" {
 #        value = "none"
 #      }
 
-      # Mount extensions share
+# Mount extensions share
 #      volume_mounts {
 #        name = "extensions"
 #        path = "/data/extensions"
 #      }
 
-      # Mount logs share
+# Mount logs share
 #      volume_mounts {
 #        name = "logs"
 #        path = "/data/logs"
 #      }
 #    }
 
-    # Extensions volume
+# Extensions volume
 #    volume {
 #      name         = "extensions"
 #      storage_name = azurerm_container_app_environment_storage.extensions.name
 #      storage_type = "AzureFile"
 #    }
 
-    # Logs volume
+# Logs volume
 #    volume {
 #      name         = "logs"
 #      storage_name = azurerm_container_app_environment_storage.logs.name
